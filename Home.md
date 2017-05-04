@@ -1,9 +1,12 @@
 Welcome to the duo wiki!
 
-# 硬件 BOM
+## 硬件 BOM
 
-## AC/DC 模块
-http://www.mornsun.cn/uploads/pdf/LD03-10Bxx.pdf
+### AC/DC 模块
+准确型号: LD03-10B05
+输出: DC5V/600mA
+Datasheet: http://www.mornsun.cn/uploads/pdf/LD03-10Bxx.pdf
 
-## RS-485 Transceiver
+
+### RS-485 Transceiver
 SP3485EN-L
