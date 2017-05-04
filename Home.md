@@ -2,6 +2,9 @@ Welcome to the duo wiki!
 
 ## 硬件 BOM
 
+### SoC
+ESP-12E or ESP-12F
+
 ### AC/DC 模块
 准确型号: LD03-10B05
 
