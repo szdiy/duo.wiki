@@ -4,7 +4,9 @@ Welcome to the duo wiki!
 
 ### AC/DC 模块
 准确型号: LD03-10B05
+
 输出: DC5V/600mA
+
 Datasheet: http://www.mornsun.cn/uploads/pdf/LD03-10Bxx.pdf
 
 
