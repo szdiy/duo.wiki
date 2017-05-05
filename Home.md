@@ -14,4 +14,4 @@ Datasheet: http://www.mornsun.cn/uploads/pdf/LD03-10Bxx.pdf
 
 
 ### RS-485 Transceiver
-SP3485EN-L
+[SP3485EN-L](https://www.digikey.com/product-detail/en/exar-corporation/SP3485EN-L-TR/1016-1817-1-ND/3586534)
